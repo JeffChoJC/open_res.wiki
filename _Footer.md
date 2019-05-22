@@ -1,3 +1,3 @@
-**[MVP List]**(https://github.com/JeffChoJC/full_stack_project/wiki/MVP-List)
+[MVP List](https://github.com/JeffChoJC/full_stack_project/wiki/MVP-List)
 
-**[Database Schema]**(https://github.com/JeffChoJC/full_stack_project/wiki/Schema)
+[Database Schema](https://github.com/JeffChoJC/full_stack_project/wiki/Schema)
