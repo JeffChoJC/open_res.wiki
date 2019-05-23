@@ -50,6 +50,7 @@
 | open_time | time | not null |
 | close_time | time | not null |
 | rating | integer | not null |
+| price_range | string | not null |
 | owner_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
