@@ -18,46 +18,46 @@
             ownerId: 13,
             name: 'Fig & Olive',
             address: '10 E 52nd Street',
-            star: 4,
+            star: 4.4,
             city: 'New York',
             state: 'NY',
-            zipcode: '10019',
-            phone_number: '212-823-9800',
-            openTime: '12:00:00',
+            zipcode: '10021',
+            phone_number: '(212)319-2002',
+            openTime: '11:00:00',
             closeTime: '22:00:00',
-            cuisine: 'Japanese',
-            photoIds:[2,5,6],
-            reservations: [62,78,99,123],
-            reviewIds: [34,98,100]
+            cuisine: 'Mediterranean',
+            photoIds:[1, 2, 3],
+            reservations: [1, 9, 21, 32],
+            reviewIds: [11, 20, 27]
           }
           // ...more restaurants
         }
         reservations: {
-          10: {
-            id: 10,
-            userId: 12,
+          9: {
+            id: 9,
+            userId: 11,
             restaurantId: 1,
-            time: '18:00:00',
-            date: '02/01/2018'
+            time: '19:30:00',
+            date: '06/07/2019'
             seats: 2,
           }
           // ...more reservations
         }
-        favourites: {
-          12: {
-            id: 12,
-            userId: 11,
+        favorites: {
+          11: {
+            id: 11,
+            userId: 1,
             restaurantId: 1,
           }
           // ...more favourites
         }
         reviews: {
-          20: {
-            id: 20,
-            userId: 16,
-            restaurantId: 2,
+          18: {
+            id: 18,
+            userId: 4,
+            restaurantId: 1,
             rating: 5,
-            comment: 'OMG!'
+            comment: 'Lick-my-spoon good.'
           }
           // ...more reviews
         }
@@ -68,17 +68,17 @@
       },
   
       errors: {
-        login: ["Incorrect username/password combination"] 
-        reservationsForm: ["Invalid reservation"],
+        login: ["Incorrect username/password."] 
+        reservationsForm: ["Reservation requested is unavailable."],
       },
   
       session: {
         currentUser: {
           id: 1,
-          firstName: "Jiro",
-          lastName: "Ono",
-          email: "thesushigod@opentable.com",
-          phoneNumber: ''
+          firstName: "John",
+          lastName: "Doe",
+          email: "john_doe@gmail.com",
+          phoneNumber: '(123)456-7890'
         }
       }
     }
