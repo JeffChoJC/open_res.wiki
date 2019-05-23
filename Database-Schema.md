@@ -49,7 +49,7 @@
 | phone_number | string | not null, indexed, unique |
 | open_time | time | not null |
 | close_time | time | not null |
-| rating | integer | not null |
+| rating | decimal | not null |
 | price_range | string | not null |
 | owner_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |
@@ -67,7 +67,7 @@
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
-| overall_rating | integer | not null, include: [1, 2, 3, 4, 5] |
+| overall_rating | decimal | not null |
 | food_rating | integer | not null, include: [1, 2, 3, 4, 5] |
 | service_rating | integer | not null, include: [1, 2, 3, 4, 5] |
 | ambience_rating | integer | not null, include: [1, 2, 3, 4, 5] |
