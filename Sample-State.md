@@ -15,10 +15,10 @@
         restaurants: {
           1: {
             id: 1,
-            ownerId: 1,
-            name: 'Masa',
-            address: '10 Columbus Cir',
-            star: 3,
+            ownerId: 13,
+            name: 'Fig & Olive',
+            address: '10 E 52nd Street',
+            star: 4,
             city: 'New York',
             state: 'NY',
             zipcode: '10019',
