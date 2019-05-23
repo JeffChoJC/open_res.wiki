@@ -10,13 +10,13 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many reservations
-* has_many favorite_restaurants (through favorites)
-* has_many owned_restaurants
-* has_many reviews
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+* 'has_many' reservations
+* `has_many` favorite_restaurants (through favorites)
+* 'has_many' owned_restaurants
+* 'has_many' reviews
 
 ### reservations
 | **Column Name** | **Data Type** | **Details** |
@@ -30,10 +30,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* belongs_to user
-* belongs_to restaurant
-* index on date, unique: true
-* index on time, unique: true
+* 'belongs_to' user
+* 'belongs_to' restaurant
+* index on 'date', unique: true
+* index on 'time', unique: true
 
 ### restaurants
 | **Column Name** | **Data Type** | **Details** |
@@ -55,13 +55,13 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* belongs_to owner
-* has_many favorited (through favorites)
-* has_many reservations
-* has_many reviews
-* index on name, unique: true
-* index on address, unique: true
-* index on phone_number, unique: true
+* 'belongs_to' owner
+* 'has_many' favorited (through favorites)
+* 'has_many' reservations
+* 'has_many' reviews
+* index on 'name', unique: true
+* index on 'address', unique: true
+* index on 'phone_number', unique: true
 
 ### reviews
 | **Column Name** | **Data Type** | **Details** |
@@ -79,6 +79,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* belongs_to restaurant
-* belongs_to user
-* index on user_id, unique: true
+* 'belongs_to' restaurant
+* 'belongs_to' user
+* index on 'user_id', unique: true
