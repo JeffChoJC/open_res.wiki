@@ -1,5 +1,5 @@
 ## Schema
-### users
+### `users`
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
@@ -18,7 +18,7 @@
 * 'has_many' owned_restaurants
 * 'has_many' reviews
 
-### reservations
+### `reservations`
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
@@ -35,7 +35,7 @@
 * index on 'date', unique: true
 * index on 'time', unique: true
 
-### restaurants
+### `restaurants`
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
@@ -63,7 +63,7 @@
 * index on 'address', unique: true
 * index on 'phone_number', unique: true
 
-### reviews
+### `reviews`
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
