@@ -3,7 +3,8 @@
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
-| username | string | not null, indexed, unique |
+| fname | string | not null, indexed, unique |
+| lname | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null, unique |
 | session_token | string | not null, indexed, unique |
@@ -22,8 +23,8 @@
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
-| date | date | not null, indexed, unique |
-| time | time | not null, indexed, unique |
+| date | date | not null, indexed |
+| time | time | not null, indexed |
 | party_size | integer | not null |
 | restaurant_id | integer | not null, indexed, foreign key |
 | user_id| integer | not null, indexed, foreign key |
@@ -32,8 +33,8 @@
 
 * `belongs_to` user
 * `belongs_to` restaurant
-* index on `date`, unique: true
-* index on `time`, unique: true
+* index on `date`
+* index on `time`
 
 ### `restaurants`
 | **Column Name** | **Data Type** | **Details** |
@@ -81,4 +82,3 @@
 
 * `belongs_to` restaurant
 * `belongs_to` user
-* index on `user_id`, unique: true
