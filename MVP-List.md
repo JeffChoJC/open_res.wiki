@@ -4,7 +4,7 @@
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (writing reviews & saving favorites)
+* Users can't use certain features without logging in (make reservations, writing reviews & saving favorites)
 
 ### 3. Create & Search Restaurants (05/31/2018, 1 day)
 
@@ -17,7 +17,7 @@
 * Users can choose to 'sign up' or 'sign in' when reserving to receive rewards/points
 * Users can reserve without signing up or signing in but must provide first name, last name, phone number & email
 * Users can select a 'special occasion' (optional)
-* Users can add special requests (optional)
+*  **BONUS:** Users can add special requests (optional)
 
 ### 5. Ratings/Reviews (06/05/2018, 1 day)
 
