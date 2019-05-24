@@ -27,14 +27,13 @@
 | time | time | not null, indexed |
 | party_size | integer | not null |
 | restaurant_id | integer | not null, indexed, foreign key |
-| user_id| integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * `belongs_to` user
 * `belongs_to` restaurant
-* index on `date`
-* index on `time`
+* composite index on [:user_id, :date, :time]
 
 ### `restaurants`
 | **Column Name** | **Data Type** | **Details** |
