@@ -10,8 +10,10 @@
 * `/homepage` - includes a splash, and indexes restaurants
 * `/login`
 * `/signup`
+* `/users/:id`
+* `/users/:id/reservations`
+* `/users/:id/favorites`
 * `/restaurants`
 * `/restaurants/:restaurantId`
-* `/restaurants/reviews`
+* `/restaurants/:restaurantId/reviews`
 * `/reviews/:id`
-* `/users/:id/reservations`
