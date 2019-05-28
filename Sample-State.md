@@ -29,7 +29,7 @@
         openTime: '11:00:00',
         closeTime: '22:00:00',
         cuisine: 'Mediterranean',
-        photoIds: [1, 2, 3],
+        photoUrls: [1, 2, 3],
         reservationIds: [1, 9, 21, 32],
         reviewIds: [11, 20, 27],
         favoritedIds: [2, 9, 11]
