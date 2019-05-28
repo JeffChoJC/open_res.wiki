@@ -18,19 +18,19 @@
 
 ### `Reservations`
 * GET `/api/users/:id/reservations`
-* GET `/api/users/:id/reservations/reservationId`
+* GET `/api/users/:id/reservations:reservationId`
 * POST `/api/restaurants/:id/reservations`
 * PATCH `/api/users/:id/reservations/reservationId`
 * DELETE `/api/users/:id/reservations/reservationId`
 
 ### `Reviews`
 * GET `/api/restaurants/:id/reviews`
-* GET `/api/reviews/:id`
+* GET `/api/restaurants/:id/reviews/reviewId`
 * POST `/api/restaurants/:id/reviews`
-* PATCH `/api/reviews/:id`
-* DELETE `/api/reviews/:id`
+* PATCH `/api/restaurants/:id/reviews/reviewId`
+* DELETE `/api/restaurants/:id/reviews/reviewId`
 
 ### `Favorites`
 * GET `/api/users/:id/favorites`
 * POST `/api/favorites`
-* DELETE `/api/favorites/:id`
+* DELETE `/api/users/:id/favorites/favoriteId`
