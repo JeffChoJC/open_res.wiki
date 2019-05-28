@@ -3,8 +3,8 @@
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
-| fname | string | not null, indexed, unique |
-| lname | string | not null, indexed, unique |
+| fname | string | not null, indexed |
+| lname | string | not null, indexed |
 | phone_number | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null, unique |
@@ -12,7 +12,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index on `username`, unique: true
+* index on `fname`, `lname`
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 * `has_many` reservations
