@@ -19,10 +19,9 @@
 ### `Reservations`
 * GET `/api/users/:id/reservations`
 * GET `/api/users/:id/reservations/reservationId`
-* GET `/api/reservations/:id`
 * POST `/api/restaurants/:id/reservations`
-* PATCH `/api/reservations/:id`
-* DELETE `/api/reservations/:id`
+* PATCH `/api/users/:id/reservations/reservationId`
+* DELETE `/api/users/:id/reservations/reservationId`
 
 ### `Reviews`
 * GET `/api/restaurants/:id/reviews`
