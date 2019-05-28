@@ -82,13 +82,6 @@
   },
   
   session: {
-    currentUser: {
-      id: 1,
-      firstName: "John",
-      lastName: "Doe",
-      email: "john_doe@gmail.com",
-      phoneNumber: '(123)456-7890'
-    }
-  }
+    currentUserId: 1 
 }
 ```
