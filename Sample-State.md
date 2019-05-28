@@ -21,6 +21,7 @@
         name: 'Fig & Olive',
         address: '10 E 52nd Street',
         stars: 4.4,
+        priceRange: '$31 - $50',
         city: 'New York',
         state: 'NY',
         zipcode: '10021',
