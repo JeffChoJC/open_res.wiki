@@ -40,6 +40,7 @@
 | **Column Name** | **Data Type** | **Details** |
 | - | - | - |
 | id | integer | not null, primary key |
+| owner_id | integer | not null, indexed, foreign key|
 | name | string | not null, indexed, unique |
 | cuisine | string | not null |
 | description | string | |
@@ -52,7 +53,6 @@
 | close_time | time | not null |
 | rating | decimal | not null |
 | price_range | string | not null |
-| owner_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
