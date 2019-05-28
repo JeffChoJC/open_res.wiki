@@ -1,5 +1,5 @@
 ## `HTML`
-* `GET /` StatePagesController#root
+* `GET /` StaticPagesController#root
 
 ## `API ENDPOINT`
 ### `Users`
