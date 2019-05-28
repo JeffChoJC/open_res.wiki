@@ -19,7 +19,7 @@
         ownerId: 13,
         name: 'Fig & Olive',
         address: '10 E 52nd Street',
-        star: 4.4,
+        stars: 4.4,
         city: 'New York',
         state: 'NY',
         zipcode: '10021',
@@ -27,7 +27,7 @@
         openTime: '11:00:00',
         closeTime: '22:00:00',
         cuisine: 'Mediterranean',
-        photoIds:[1, 2, 3],
+        photoIds: [1, 2, 3],
         reservations: [1, 9, 21, 32],
         reviewIds: [11, 20, 27]
       }
@@ -50,7 +50,7 @@
         userId: 1,
         restaurantId: 1,
       }
-      // ...more favourites
+      // ...more favorites
     }
     reviews: {
       18: {
