@@ -8,6 +8,7 @@
         firstName: 'John',
         lastName: 'Doe',
         phoneNumber: '(123)456-7890',
+        listedRestaurantIds: [2, 10],
         reservations: [11, 9],
         favouriteIds: [1,2,3],
         reviewIds: [2,5]
