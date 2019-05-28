@@ -1,6 +1,6 @@
 ### 1. Hosting on Heroku (05/28/2018, 1 day)
 
-### 2. New account creation, login, and guest/demo login (05/29/2018, 2 days)
+### 2. New Account Creation, Login, and Guest/Demo Login (05/29/2018, 2 days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
