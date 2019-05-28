@@ -17,20 +17,20 @@
 * PATCH `/api/restaurants/:id`
 
 ### `Reservations`
-* GET `/api/users/:id/reservations`
-* GET `/api/users/:id/reservations:reservationId`
-* POST `/api/restaurants/:id/reservations`
-* PATCH `/api/users/:id/reservations/reservationId`
-* DELETE `/api/users/:id/reservations/reservationId`
+* GET `/api/users/:user_id/reservations`
+* GET `/api/users/:user_id/reservations/:id`
+* POST `/api/restaurants/:restaurant_id/reservations`
+* PATCH `/api/users/:user_id/reservations/:id`
+* DELETE `/api/users/:user_id/reservations/:id`
 
 ### `Reviews`
-* GET `/api/restaurants/:id/reviews`
-* GET `/api/restaurants/:id/reviews/reviewId`
-* POST `/api/restaurants/:id/reviews`
-* PATCH `/api/restaurants/:id/reviews/reviewId`
-* DELETE `/api/restaurants/:id/reviews/reviewId`
+* GET `/api/restaurants/:restaurant_id/reviews`
+* GET `/api/restaurants/:restaurant_id/reviews/:id`
+* POST `/api/restaurants/:restaurant_id/reviews`
+* PATCH `/api/restaurants/:restaurant_id/reviews/:id`
+* DELETE `/api/restaurants/:restaurant_id/reviews/:id`
 
 ### `Favorites`
-* GET `/api/users/:id/favorites`
+* GET `/api/users/:user_id/favorites`
 * POST `/api/favorites`
-* DELETE `/api/users/:id/favorites/favoriteId`
+* DELETE `/api/users/:user_id/favorites/:id`
