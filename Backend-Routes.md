@@ -3,32 +3,34 @@
 
 ## `API ENDPOINT`
 ### `Users`
-* `GET /api/users/:id` (returns users info)
-* `POST /api/users` (sign up)
+* `GET /api/users/:id`
+* `POST /api/users`
 
 ### `Session`
-* `POST /api/session` (login)
-* `DELETE /api/session` (logout)
+* `POST /api/session`
+* `DELETE /api/session`
 
 ### `Restaurants`
-* `GET /api/restaurants` (All Restaurants)
-* `GET /api/restaurants/:id` (A Restaurant)
-* `POST /api/restaurants/` (Create a Restaurant)
-* `PATCH /api/restaurants/:id` (Edit a Restaurant)
+* `GET /api/restaurants`
+* `GET /api/restaurants/:id`
+* `POST /api/restaurants/`
+* `PATCH /api/restaurants/:id`
 
 ### `Reservations`
 * `GET /api/users/:id/reservations`
+* `GET /api/reservations/:id`
 * `POST /api/restaurants/:id/reservations`
 * `PATCH /api/reservations/:id`
 * `DELETE /api/reservations/:id`
 
 ### `Reviews`
 * `GET /api/restaurants/:id/reviews`
+* `GET /api/reviews/:id`
 * `POST /api/restaurants/:id/reviews`
 * `PATCH /api/reviews/:id`
 * `DELETE /api/reviews/:id`
 
-### `Favourites`
-* `GET /api/users/:id/favourites`
-* `POST /api/favourites`
-* `DELETE /api/favourites/:id`
+### `Favorites`
+* `GET /api/users/:id/favorites`
+* `POST /api/favorites`
+* `DELETE /api/favorites/:id`
