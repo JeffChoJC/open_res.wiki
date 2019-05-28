@@ -20,7 +20,7 @@
         ownerId: 13,
         name: 'Fig & Olive',
         address: '10 E 52nd Street',
-        stars: 4.4,
+        stars: 4.3,
         priceRange: '$31 - $50',
         city: 'New York',
         state: 'NY',
@@ -58,10 +58,15 @@
     reviews: {
       18: {
         id: 18,
-        userId: 4,
+        authorId: 4,
         restaurantId: 1,
-        rating: 5,
-        comment: 'Lick-my-spoon good.'
+        overallRating: 4.3,
+        foodRating: 4,
+        serviceRating: 5,
+        ambienceRating: 4,
+        valueRating: 4,
+        noiseLevel: 2,
+        body: 'Lick-my-spoon good.'
       }
       // ...more reviews
     }
