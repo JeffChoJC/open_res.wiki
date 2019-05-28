@@ -18,7 +18,7 @@
 
 ### `Reservations`
 * GET `/api/users/:id/reservations`
-* GET `/api/users/:id/reservations/:id`
+* GET `/api/users/:id/reservations/reservationId`
 * GET `/api/reservations/:id`
 * POST `/api/restaurants/:id/reservations`
 * PATCH `/api/reservations/:id`
