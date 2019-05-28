@@ -9,7 +9,7 @@
         lastName: 'Doe',
         phoneNumber: '(123)456-7890',
         listedRestaurantIds: [2, 10],
-        reservations: [11, 9],
+        reservationIds: [11, 9],
         favoriteIds: [1, 2, 3],
         reviewIds: [2,5]
       }
@@ -30,8 +30,9 @@
         closeTime: '22:00:00',
         cuisine: 'Mediterranean',
         photoIds: [1, 2, 3],
-        reservations: [1, 9, 21, 32],
-        reviewIds: [11, 20, 27]
+        reservationIds: [1, 9, 21, 32],
+        reviewIds: [11, 20, 27],
+        favoritedIds: [2, 9, 11]
       }
       // ...more restaurants
     }
