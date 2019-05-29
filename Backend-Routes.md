@@ -17,11 +17,11 @@
 * PATCH `/api/restaurants/:id`
 
 ### `Reservations`
-* GET `/api/users/:user_id/reservations`
-* GET `/api/users/:user_id/reservations/:id`
+* GET `/api/reservations`
+* GET `/api/reservations/:id`
 * POST `/api/restaurants/:restaurant_id/reservations`
-* PATCH `/api/users/:user_id/reservations/:id`
-* DELETE `/api/users/:user_id/reservations/:id`
+* PATCH `/api/reservations/:id`
+* DELETE `/api/reservations/:id`
 
 ### `Reviews`
 * GET `/api/restaurants/:restaurant_id/reviews`
@@ -31,6 +31,6 @@
 * DELETE `/api/restaurants/:restaurant_id/reviews/:id`
 
 ### `Favorites`
-* GET `/api/users/:user_id/favorites`
+* GET `/api/favorites`
 * POST `/api/favorites`
-* DELETE `/api/users/:user_id/favorites`
+* DELETE `/api/favorites` (Custom Route in Favorites Controller)
