@@ -33,4 +33,4 @@
 ### `Favorites`
 * GET `/api/users/:user_id/favorites`
 * POST `/api/favorites`
-* DELETE `/api/users/:user_id/favorites/:id`
+* DELETE `/api/users/:user_id/favorites`
