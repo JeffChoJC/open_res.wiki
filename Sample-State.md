@@ -5,13 +5,13 @@
       13: {
         id: 13,
         email: 'john_doe@gmail.com',
-        fName: 'John',
-        lName: 'Doe',
-        phoneNumber: '(123)456-7890',
-        listedRestaurantIds: [2, 10],
-        reservationIds: [11, 9],
-        favoriteIds: [1, 2, 3],
-        reviewIds: [2,5]
+        fname: 'John',
+        lname: 'Doe',
+        phone_number: '(123)456-7890',
+        listed_restaurant_ids: [2, 10],
+        reservation_ids: [11, 9],
+        favorite_ids: [1, 2, 3],
+        review_ids: [2,5]
       }
     }
     restaurants: {
@@ -21,26 +21,26 @@
         name: 'Fig & Olive',
         address: '10 E 52nd Street',
         stars: 4.3,
-        priceRange: '$31 - $50',
+        price_range: '$31 - $50',
         city: 'New York',
         state: 'NY',
         zipcode: '10021',
         phone_number: '(212)319-2002',
-        openTime: '11:00:00',
-        closeTime: '22:00:00',
+        open_time: '11:00:00',
+        close_time: '22:00:00',
         cuisine: 'Mediterranean',
-        photoUrls: [1, 2, 3],
-        reservationIds: [1, 9, 21, 32],
-        reviewIds: [11, 20, 27],
-        favoritedIds: [2, 9, 11]
+        photo_urls: [1, 2, 3],
+        reservation_ids: [1, 9, 21, 32],
+        review_ids: [11, 20, 27],
+        favorited_ids: [2, 9, 11]
       }
       // ...more restaurants
     }
     reservations: {
       9: {
         id: 9,
-        userId: 11,
-        restaurantId: 1,
+        user_id: 11,
+        restaurant_id: 1,
         time: '19:30:00',
         date: '06/07/2019'
         seats: 2,
@@ -50,22 +50,22 @@
     favorites: {
       11: {
         id: 11,
-        userId: 1,
-        restaurantId: 1,
+        user_id: 1,
+        restaurant_id: 1,
       }
       // ...more favorites
     }
     reviews: {
       18: {
         id: 18,
-        authorId: 4,
-        restaurantId: 1,
-        overallRating: 4.3,
-        foodRating: 4,
-        serviceRating: 5,
-        ambienceRating: 4,
-        valueRating: 4,
-        noiseLevel: 2,
+        author_id: 4,
+        restaurant_id: 1,
+        overall_rating: 4.3,
+        food_rating: 4,
+        service_rating: 5,
+        ambience_rating: 4,
+        value_rating: 4,
+        noise_level: 2,
         body: 'Lick-my-spoon good.'
       }
       // ...more reviews
@@ -78,10 +78,10 @@
   
   errors: {
     login: ["Incorrect username/password."] 
-    reservationsForm: ["Reservation requested is unavailable."],
+    reservations_form: ["Reservation requested is unavailable."],
   },
   
   session: {
-    currentUserId: 1 
+    current_user_id: 1 
 }
 ```
