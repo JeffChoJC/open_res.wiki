@@ -5,8 +5,8 @@
       13: {
         id: 13,
         email: 'john_doe@gmail.com',
-        firstName: 'John',
-        lastName: 'Doe',
+        fName: 'John',
+        lName: 'Doe',
         phoneNumber: '(123)456-7890',
         listedRestaurantIds: [2, 10],
         reservationIds: [11, 9],
