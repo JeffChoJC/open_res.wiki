@@ -8,13 +8,13 @@
 ### 3. Create & Search Restaurants (05/31/2018, 1 day)
 
 * Users can submit a form to list a restaurant
+* Users can view a list of available restaurants
 * Users can search for tables at restaurants providing date, time, size of party, and location
 
 ### 4. Reservations (06/03/2018, 3 days)
 
 * Users can click open time slots to reserve a table
-* Users can choose to 'sign up' or 'sign in' when reserving to receive rewards/points
-* Users can reserve without signing up or signing in but must provide first name, last name, phone number & email
+* Users must 'sign up' or 'sign in' to reserve a table
 * Users can select a 'special occasion' (optional)
 *  **BONUS:** Users can add special requests (optional)
 
