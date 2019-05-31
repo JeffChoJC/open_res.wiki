@@ -15,6 +15,7 @@
 * index on `fname`, `lname`
 * index on `email`, unique: true
 * index on `phone_number`, unique: true
+* index on `owner_id`, unique: true
 * index on `session_token`, unique: true
 * `has_many` reservations
 * `has_many` favorite_restaurants (through favorites)
@@ -68,7 +69,7 @@
 * index on `address`
 * index on `city`
 * index on `state`
-* index on 'zipcode
+* index on `zipcode`
 
 ### `reviews`
 | **Column Name** | **Data Type** | **Details** |
