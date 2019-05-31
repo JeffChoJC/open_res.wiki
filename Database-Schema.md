@@ -43,13 +43,13 @@
 | id | integer | not null, primary key |
 | owner_id | integer | not null, indexed, foreign key|
 | name | string | not null, indexed, unique |
-| cuisine | string | not null |
+| cuisine | string | not null, indexed |
 | description | string | |
 | address | string | not null, indexed |
-| city | string | not null |
-| state | string | not null |
-| zipcode | integer | not null |
-| phone_number | string | not null, indexed, unique |
+| city | string | not null, indexed |
+| state | string | not null, indexed |
+| zipcode | integer | not null, indexed |
+| phone_number | string | not null, unique |
 | open_time | time | not null |
 | close_time | time | not null |
 | rating | decimal | not null |
@@ -64,6 +64,11 @@
 * index on `name`, unique: true
 * index on `address`, unique: true
 * index on `phone_number`, unique: true
+* index on `cuisine`
+* index on `address`
+* index on `city`
+* index on `state`
+* index on 'zipcode
 
 ### `reviews`
 | **Column Name** | **Data Type** | **Details** |
