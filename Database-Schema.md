@@ -5,7 +5,7 @@
 | id | integer | not null, primary key |
 | fname | string | not null, indexed |
 | lname | string | not null, indexed |
-| phone_number | string | not null, indexed, unique |
+| phone_number | string | indexed, unique |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null, unique |
 | session_token | string | not null, indexed, unique |
@@ -50,12 +50,12 @@
 | state | string | not null, indexed |
 | zipcode | integer | not null, indexed |
 | phone_number | string | not null, unique |
-| open_time | time | not null |
-| close_time | time | not null |
-| rating | decimal | not null |
-| price_range | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| open_time | time | |
+| close_time | time | |
+| rating | decimal | |
+| price_range | string | |
+| created_at | datetime | |
+| updated_at | datetime | |
 
 * `belongs_to` owner
 * `has_many` favorited (through favorites)
