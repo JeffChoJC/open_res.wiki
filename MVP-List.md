@@ -2,8 +2,7 @@
 
 ### 2. New Account Creation, Login, and Guest/Demo Login (05/29/2018, 2 days)
 
-* Users can sign up, sign in, log out
-* Users can use a demo login to try the site
+* Users can sign up, sign in, sign out
 * Users can't use certain features without logging in (make reservations, writing reviews & saving favorites)
 
 ### 3. Create & Search Restaurants (05/31/2018, 1 day)
