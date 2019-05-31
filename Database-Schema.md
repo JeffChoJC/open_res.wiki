@@ -43,7 +43,7 @@
 | id | integer | not null, primary key |
 | owner_id | integer | not null, indexed, foreign key|
 | name | string | not null, indexed, unique |
-| cuisine | string | not null, indexed |
+| cuisine | string | indexed |
 | description | string | |
 | address | string | not null, indexed |
 | city | string | not null, indexed |
