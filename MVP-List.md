@@ -7,7 +7,6 @@
 
 ### 3. Create & Search Restaurants (05/31/2018, 1 day)
 
-* Users can submit a form to list a restaurant
 * Users can view a list of available restaurants
 * Users can search for tables at restaurants providing date, time, size of party, and location
 
