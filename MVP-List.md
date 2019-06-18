@@ -5,7 +5,7 @@
 * Users can sign up, sign in, sign out
 * Users can't use certain features without logging in (make reservations, writing reviews & saving favorites)
 
-### 3. Create & Search Restaurants (05/31/2018, 1 day)
+### 3. Search Restaurants (05/31/2018, 1 day)
 
 * Users can view a list of available restaurants
 * Users can search for tables at restaurants providing date, time, size of party, and location
